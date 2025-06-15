@@ -1,0 +1,1 @@
+this is a comment from feature1 branch in file2
