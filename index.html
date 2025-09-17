@@ -1,0 +1,29 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Software License Entry</title>
+</head>
+<body>
+    <h1>Enter Software License Details</h1>
+    <form method="POST">
+        <label>License Name:</label><br>
+        <input type="text" name="license_name" required><br><br>
+
+        <label>Quantity:</label><br>
+        <input type="number" name="quantity" required><br><br>
+
+        <label>Department:</label><br>
+        <input type="text" name="department" required><br><br>
+
+        <input type="submit" value="Submit">
+    </form>
+
+    <h2>Entered Licenses</h2>
+    <ul>
+        {% for license in licenses %}
+            <li>{{ license.license_name }} - {{ license.quantity }} - {{ license.department }}</li>
+        {% endfor %}
+    </ul>
+</body>
+</html>
+
